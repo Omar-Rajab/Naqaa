@@ -1,0 +1,487 @@
+/* Start Variables */
+:root {
+    --head-h-foot: #FFEB3B;
+    --h-color: #1A252F;
+    --p-color: #4A4A4A;
+    --b-a-back: #2ECC71;
+    --main-padding: 60px;
+    --main-transition: 0.3s;
+    --border-raduis: 6px;
+}
+/* End Variables */
+/* Start Global Rules */
+* {
+    -webkit-box-sizing: border-box;
+    -moz-box-sizing: border-box;
+    box-sizing: border-box;
+    padding: 0;
+    margin: 0;
+}
+html {
+    scroll-behavior: smooth;
+}
+body {
+    font-family: "Open Sans", sans-serif;
+    background-color: #FAFAFA;
+}
+.container {
+    padding-left: 15px;
+    padding-right: 15px;
+    margin-left: auto;
+    margin-right: auto;
+}
+ul {
+    list-style: none;
+}
+a {
+    text-decoration: none;
+}
+::-webkit-scrollbar {
+    width: 15px;
+}
+::-webkit-scrollbar-track {
+    background-color: var(--second-color);
+}
+::-webkit-scrollbar-thumb {
+    background-color: var(--main-color);
+}
+::-webkit-scrollbar-thumb:hover {
+    background-color: #c6a10a;
+}
+/* Small Screen */
+@media (min-width: 768px) {
+    .container {
+        width: 750px;
+    }
+}
+/* Medium Screen */
+@media (min-width: 992px) {
+    .container {
+        width: 970px;
+    }
+}
+/* Larg Screen */
+@media (min-width: 1200px) {
+    .container {
+        width: 1170px;
+    }
+}
+/* End Global Rules */
+/* Start Header */
+header {
+    position: relative;
+    background-color: var(--b-a-back);
+    padding: 10px 0;
+    min-height: 80px;
+}
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+header .container .logo {
+    display: flex;
+    align-items: center
+}
+header .container .logo h1 {
+    margin: 0 15px 0 0;
+    font-size: 28px;
+    color: #FFEB3B;
+}
+header .container .logo img {
+    width: 150px;
+    height: 65px;
+    margin-left: -60px;
+}
+header .container nav {
+    display: flex;
+    align-items: center;
+}
+header .container nav ul {
+    display: flex;
+    align-items: center;
+}
+header .container nav ul li a {
+    margin-right: 2px;
+    padding: 32px 10px;
+    transition: var(--main-transition);
+    /* color: var(--h-color); */
+    color: #FFEB3B;
+    font-weight: bold;
+    font-size: 14px;
+}
+header .container nav ul li a:hover {
+    background-color: #FAFAFA;
+    color: var(--h-color);
+}
+/* Start Media */
+@media (min-width: 768px) {
+    header .container nav .toggle-menu {
+        display: none;
+    }
+}
+@media (max-width: 767px) {
+    header {
+        z-index: 99999 !important;
+    }
+    header .container .logo h1 {
+        font-size: 22px;
+    }
+    header .container .logo img {
+        height: 60px;
+    }
+    header .container nav ul {
+        flex-direction: column;
+        position: absolute;
+        right: 0;
+        top: 80px;
+        background-color: #1a252fdb;
+        width: 100%;
+        padding: 0;
+        display: none;
+    }
+    header .container nav ul::before {
+        position: absolute;
+        content: "";
+        border: 14px solid;
+        border-color: transparent transparent #1a252fdb transparent;
+        right: 23px;
+        top: -27px;
+        display: none;
+    }
+    header .container nav .toggle-menu {
+        font-size: 25px;
+        color: #FFEB3B;
+        cursor: pointer;
+        padding: 10px;
+    }
+    /* هااااااااااااااااام لتثبيت قايمة اللينكات */
+    header .container nav .toggle-menu:hover + ul,
+    header .container nav ul:hover {
+        display: flex;
+    }
+    header .container nav .toggle-menu:hover + ul::before,
+    header .container nav ul:hover::before {
+        display: block;
+    }
+    /* هااااااااااااااااام لتثبيت قايمة اللينكات */
+    header .container nav ul li {
+        width: 100%;
+        text-align: center;
+    }
+    header .container nav ul li:not(:last-child) {
+        border-bottom: 1px solid #fff;
+    }
+    header .container nav ul li a {
+        display: block;
+        padding: 22px 0;
+        margin: 0;
+        color: #fff;
+    }
+}
+/* End Media */
+/* End Header */
+/* Start Work Department */
+.departments {
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+}
+.departments h2 {
+    text-align: center;
+    font-size: 35px;
+    color: var(--h-color);
+    margin-bottom: 45px;
+    text-transform: capitalize;
+    position: relative;
+}
+.departments h2::before {
+    position: absolute;
+    content: "";
+    width: 13px;
+    height: 13px;
+    border: 1px solid var(--h-color);
+    border-radius: 50%;
+    bottom: -14px;
+    left: 50%;
+    transform: translateX(-50%);
+    background-color: white;
+    z-index: 1;
+}
+.departments h2::after {
+    position: absolute;
+    content: "";
+    width: 200px;
+    height: 1px;
+    background-color: var(--h-color);
+    bottom: -8px;
+    left: 50%;
+    transform: translateX(-50%);
+}
+.departments .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+    gap: 30px;
+}
+.departments .depart {
+    background-color: #ddd;
+    padding: 15px 20px;
+    border-radius: var(--border-raduis);
+}
+.departments .depart h3 {
+    color: #F44336;
+    margin-bottom: 15px;
+    text-align: center;
+}
+.departments .depart .box {
+    margin-bottom: 14px;
+}
+.departments .depart .box h4 {
+    color: var(--h-color);
+    margin-bottom: 5px;
+}
+.departments .depart .box p {
+    color: var(--p-color);
+    line-height: 1.6;
+}
+/* End Work Department */
+/* Start Form */
+/* Start Hiring Departments */
+.form-section {
+    display: flex;
+    background-color: #eee;
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+}
+.form-section .hiring {
+    flex: 1;
+    padding: 0 20px;
+    margin-left: 18px;
+}
+.form-section .hiring h2 {
+    color: #F44336;
+    font-size: 35px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.form-section .hiring .hiring-requirements .req {
+    margin-bottom: 14px;
+}
+.form-section .hiring .hiring-requirements .req h3 {
+    color: var(--h-color);
+    text-transform: capitalize;
+    margin-bottom: 8px;
+    font-size: 20px;
+}
+.form-section .hiring .hiring-requirements .req p {
+    font-size: 18px;
+    color: var(--p-color);
+}
+/* End Hiring Departments */
+/* start form */
+.form-section .form {
+    flex: 1;
+    padding: 0 20px;
+}
+.form-section .form h2 {
+    color: var(--b-a-back);
+    font-size: 35px;
+    text-transform: capitalize;
+    margin-bottom: 20px;
+}
+.form-section .form form .input {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 15px;
+}
+.form-section .form form .required {
+    position: relative;
+}
+.form-section .form form .required::after {
+    content: "*";
+    position: absolute;
+    color: red;
+    right: 4px;
+    top: 3px;
+    font-size: 14px;
+    font-weight: bold;
+}
+.form-section .form form .input input {
+    padding: 16px 10px;
+    border: none;
+    font-size: 18px;
+}
+.form-section .form form .input input:focus {
+    border: none;
+    outline: none;
+}
+.form-section .form form .input input:focus::placeholder {
+    color: transparent;
+    transition: var(--main-transition);
+}
+.form-section .form form .input-group {
+    display: flex;
+    margin: 15px 0;
+    align-items: center;
+}
+.form-section .form form .input-group label {
+    margin-right: 8px;
+    text-transform: capitalize;
+}
+.form-section .form form .input-group select {
+    padding: 2px;
+    border: none;
+}
+.form-section .form form .input-group select option:hover {
+    background-color: red;
+}
+.form-section .form form .input-file {
+    margin-bottom: 15px;
+}
+.checkbox .head-declaration {
+    display: flex;
+    margin-bottom: 10px;
+}
+.checkbox .head-declaration input {
+    margin-right: 10px;
+}
+.checkbox .head-declaration label h3 {
+    text-transform: capitalize;
+}
+.checkbox .read-declaration p {
+    line-height: 2;
+    font-size: 14px;
+}
+.form-section .form form .btn {
+    text-align: right;
+    margin-top: 28px;
+}
+.form-section .form form .btn button {
+    padding: 10px 20px;
+    background-color: var(--b-a-back);
+    color: white;
+    font-size: 18px;
+    font-weight: bold;
+    border: none;
+    cursor: pointer;
+    border-radius: var(--border-raduis);
+    text-transform: capitalize;
+    transition: var(--main-transition);
+}
+.form-section .form form .btn button:hover {
+    background-color: #27aa5f;
+}
+/* End form */
+/* Start Media */
+@media (max-width: 767px) {
+    .form-section {
+        flex-direction: column;
+    }
+    .form-section .hiring {
+        margin-bottom: 30px;
+    }
+    .form-section .hiring h2,
+    .form-section .form h2 {
+        font-size: 28px;
+        text-align: center;
+        margin-bottom: 30px;
+    }
+    .form-section .form form .input input {
+        font-size: 16px;
+    }
+    .form-section .hiring .hiring-requirements .req h3 {
+        font-size: 18px;
+    }
+    .form-section .hiring .hiring-requirements .req p {
+        font-size: 16px;
+    }
+    .checkbox {
+        margin-top: 25px;
+    }
+    .checkbox .read-declaration p {
+        font-size: 12px;
+    }
+    .form-section .form form .btn {
+        text-align: center;
+    }
+}
+/* End Media */
+/* End Form */
+/* Start Footer */
+footer {
+    text-align: center;
+    background-image: url(../images/Footer/footer-back.jpg);
+    background-size: cover;
+    position: relative;
+    z-index: 100;
+}
+footer .overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgb(0 0 0 / 90%);
+    z-index: -1;
+}
+footer h2 {
+    color: #FFEB3B;
+    font-size: 100px;
+    margin-bottom: 35px;
+}
+@media (max-width: 767px) {
+    footer h2 {
+        font-size: 70px;
+    }
+}
+footer .container {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
+}
+@media (max-width: 767px) {
+    footer .container .links:not(:last-child) {
+        margin-bottom: 40px;
+    }
+}
+footer .container .links a {
+    display: block;
+    color: #fff;
+    transition: var(--main-transition);
+    font-weight: bold;
+}
+footer .container .links a:hover {
+    transform: translateY(-8px);
+}
+footer .container .links a:not(:last-child) {
+    margin-bottom: 25px;
+}
+footer .social-icons {
+    margin: 25px 0;
+    display: flex;
+    justify-content: center;
+    gap: 45px;
+}
+@media (max-width: 767px) {
+    footer .social-icons {
+        margin: 40px 0;
+    }
+}
+footer .social-icons a {
+    font-size: 25px;
+    padding: 8px 12px;
+    border-radius: var(--border-raduis);
+    transition: var(--main-transition);
+    color: var(--second-color);
+    color: white;
+}
+footer .social-icons a:first-child {
+    background-color: #0866ff;
+}
+footer .social-icons a:last-child {
+    background: linear-gradient(to bottom, #e102d5, #f70b58, #f6bb00);
+}
+footer .copy-right {
+    color: #fff;
+    margin-top: 35px;
+    padding-bottom: 25px;
+}
+/* End Footer */

@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="description" content="This website is dedicated our work with natural and hyrogenated oils" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Naqaa</title>
+    <link rel="icon" href="images/icon.jpg">
+    <link rel="stylesheet" href="css/Normalize.css" />
+    <link rel="stylesheet" href="css/all.min.css" />
+    <link rel="stylesheet" href="css/master.css" />
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap" rel="stylesheet">
+</head>
+<body>
+<!-- Start Header -->
+<header>
+    <div class="container">
+        <a href="../../index.html" class="logo">
+            <h1>Naqaa</h1>
+            <img src="images/Logo/Logo.png" alt="Logo" />
+        </a>
+        <nav>
+            <i class="fas fa-bars toggle-menu"></i>
+            <ul>
+                <li><a href="../../index.html">Home</a></li>
+                <li><a href="../About/about.html">About</a></li>
+                <li><a href="../Features/features.html">Features</a></li>
+                <li><a href="../Orders/orders.html">Orders</a></li>
+                <li><a href="../Contact/contact.html">Contact</a></li>
+                <li><a href="../Career/career.html">Career</a></li>
+            </ul>
+        </nav>
+    </div>
+</header>
+<!-- End Header -->
+<!-- Start Work Department -->
+<div class="departments">
+    <h2>work departments</h2>
+    <div class="container">
+        <div class="depart">
+            <h3>Finance & Accounting</h3>
+            <div class="box">
+                <h4>Accountants</h4>
+                <p>Manage daily financial records and ensure budget accuracy</p>
+            </div>
+            <div class="box">
+                <h4>Financial Team</h4>
+                <p>Plan global investments and handle the brand's economic growth</p>
+            </div>
+        </div>
+        
+        <div class="depart">
+            <h3>Operations & Production</h3>
+            <div class="box">
+                <h4>Quality & Production</h4>
+                <p>Monitor factory standards to guarantee the absolute purity of our oil</p>
+            </div>
+            <div class="box">
+                <h4>Sales & Global Marketing</h4>
+                <p>Expand the brand's global reach and connect with international markets</p>
+            </div>
+        </div>
+
+        <div class="depart">
+            <h3>HR & Legal</h3>
+            <div class="box">
+                <h4>Human Resources - HR</h4>
+                <p>Recruit top talents and take care of our global team wellness</p>
+            </div>
+            <div class="box">
+                <h4>Legal Department</h4>
+                <p>Handle international trade contracts and ensure full legal compliance</p>
+            </div>
+        </div>
+
+        <div class="depart">
+            <h3>Support & Security</h3>
+            <div class="box">
+                <h4>Security Officers</h4>
+                <p>Maintain a safe and secure environment for our offices and factories</p>
+            </div>
+            <div class="box">
+                <h4>Office Boy</h4>
+                <p>Support daily office operations and maintain workplace cleanliness</p>
+            </div>
+        </div>
+
+    </div>
+</div>
+<!-- End Work Department -->
+<!-- Start Form -->
+<div class="form-section">
+<!-- Start Hiring Requirements -->
+    <div class="hiring">
+        <h2>hiring requirements</h2>
+        <div class="hiring-requirements">
+            <div class="req">
+                <h3>age:</h3>
+                <p>Must be 21 years old or older</p>
+            </div>
+            <div class="req">
+                <h3>military:</h3>
+                <p>Clear and defined military service status</p>
+            </div>
+            <div class="req">
+                <h3>education:</h3>
+                <p>University degree or equivalent qualification</p>
+            </div>
+            <div class="req">
+                <h3>Language:</h3>
+                <p>Good communication skills in English</p>
+            </div>
+        </div>
+    </div>
+<!-- End Hiring Requirements -->
+<!-- start form -->
+<div class="form">
+    <h2>application form</h2>
+    <form action="done-apply/done-apply.html">
+        <div class="input required">
+            <input type="text" name="name" placeholder="Full Name" required />
+        </div>
+        <div class="input required">
+            <input type="text" name="address" placeholder="Your Address" required />
+        </div>
+        <div class="input required">
+            <input type="tel" name="phone" placeholder="Phone Number" required />
+        </div>
+        <div class="input required">
+            <input type="email" name="email" placeholder="Email Address" required />
+        </div>
+        <div class="input required">
+            <input type="number" name="age" placeholder="Your Age (Minimum 21)" min="21" required />
+        </div>
+        <div class="input required">
+            <input type="text" name="nationality" placeholder="Your Nationality" required />
+        </div>
+        <div class="input required">
+            <input type="text" name="military" placeholder="Military Service Status" required />
+        </div>
+        <div class="input required">
+            <input type="text" name="education" placeholder="e.g., Cairo University - Faculty Of Commerce" required />
+        </div>
+        <div class="input required">
+            <input type="text" name="languages" placeholder="Your Languages" required />
+        </div>
+        <div class="input-group">
+            <label for="department">choose department</label>
+            <select name="department" id="department" required style="display: block;">
+                <option value="" disabled selected>Select A Department...</option>
+                <option value="finance">Finance & Accounting</option>
+                <option value="legal">Legal Department</option>
+                <option value="security">Security & Support</option>
+                <option value="hr">Human Resources</option>
+                <option value="quality">Quality & Production</option>
+                <option value="marketing">Sales & Global Marketing</option>
+                <option value="social media">Social Media</option>
+                <option value="it">IT</option>
+            </select>
+        </div>
+        <div class="input-file">
+            <input type="file" name="cv-file" accept=".pdf,.doc,.docx" required>
+        </div>
+        <div class="checkbox">
+            <div class="head-declaration">
+                <input type="checkbox" id="checked" name="checkbox" required />
+                <label for="checked"><h3>i hereby declare the following:</h3></label>
+            </div>
+            <div class="read-declaration">
+                <p>- I confirm that all my personal and education data is 100% correct.</p>
+                <p>- I take full legal responsibility for any wrong information.</p>
+                <p>- I guarantee that my uploaded CV and documents are genuine.</p>
+                <p>- I meet all the hiring rules regarding age and military service.</p>
+                <p>- I accept that the company has the right to check my background.</p>
+            </div>
+        </div>
+        <div class="btn">
+            <button type="submit">apply now</button>
+        </div>
+    </form>
+    </div>
+</div>
+<!-- end form -->
+<!-- End Form -->
+<!-- Start Footer -->
+<footer>
+    <div class="overlay"></div>
+    <h2>Naqaa</h2>
+    <div class="container">
+        <div class="links">
+            <a href="../../index.html">Home</a>
+            <a href="../About/about.html">About</a>
+        </div>
+        <div class="links">
+            <a href="../Features/features.html">Features</a>
+            <a href="../Orders/orders.html">Orders</a>
+        </div>
+        <div class="links">
+            <a href="../Contact/contact.html">Contact</a>
+            <a href="career.html">Career</a>
+        </div>
+    </div>
+    <div class="social-icons">
+        <a href="https://www.facebook.com/profile.php?id=100009313408969" class="facebook">
+            <i class="fa-brands fa-facebook-f"></i>
+        </a>
+        <a href="https://www.instagram.com/omar.rajab26/?hl=en" class="instgram">
+            <i class="fa-brands fa-instagram"></i>
+        </a>
+    </div>
+    <p class="copy-right">All Right Reserved</p>
+</footer>
+<!-- End Footer -->
+</body>
+</html>
