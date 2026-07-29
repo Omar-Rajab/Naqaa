@@ -240,11 +240,11 @@ header .container nav ul li a:hover {
         background-size: cover;
     }
     .landing .text h2 {
-        font-size: 85px;
+        font-size: 60px;
         text-align: center;
     }
     .landing .text p {
-        font-size: 25px;
+        font-size: 20px;
         text-align: center;
     }
 }
@@ -274,8 +274,12 @@ header .container nav ul li a:hover {
     font-size: 18px;
     text-align: justify;
     text-justify: inter-character;
-    line-height: 2;
+    line-height: 1.7;
     word-break: break-word;
+    /* لمنع الفراغات تماما بين الكلمات في كل الشاشات */
+    -webkit-hyphens: auto;
+    -ms-hyphens: auto;
+    hyphens: auto;
 }
 /* Start Media */
 @media (max-width: 767px) {
@@ -313,6 +317,10 @@ header .container nav ul li a:hover {
     .about .text {
         width: 100%;
     }
+    /* .about .text p, p {
+        text-align: left;
+        font-size: 15px;
+    } */
 }
 /* End Media */
 /* End About-Info */

@@ -244,57 +244,72 @@ header .container nav ul li a:hover {
         background-size: cover;
     }
     .landing .text h2 {
-        font-size: 85px;
+        font-size: 60px;
         text-align: center;
     }
     .landing .text p {
-        font-size: 22px;
+        font-size: 18px;
         text-align: center;
     }
 }
 /* End Media */
-/* Start Landing */
+/* End Landing */
 /* Start Deal */
 .deal {
-    padding-top: var(--main-padding);
-    padding-bottom: var(--main-padding);
     display: flex;
     align-items: center;
-    justify-content: space-around;
-    height: 100vh;
-    gap: 10px;
+    justify-content: space-between;
+    padding-top: var(--main-padding);
+    padding-bottom: var(--main-padding);
+    gap: 30px;
+}
+.deal .text {
+    flex: 1;
+    text-align: center;
 }
 .deal .text h2 {
     font-size: 40px;
     text-transform: capitalize;
     line-height: 1.4;
+    margin: 0;
 }
 .deal .text h2 span {
     color: var(--b-a-back);
 }
+.deal .image {
+    flex: 1;
+    text-align: center;
+}
 .deal .image img {
-    width: 400px;
-    height: 500px;
+    width: 85%;
+    max-width: 100%;
+    height: auto;
+    display: inline-block;
 }
 /* Start Media */
-@media (min-width: 768px) {
-    .deal .text {
-        margin-right: 40px;
+@media (max-width: 991px) {
+    .deal .text h2 {
+        font-size: 32px;
+    }
+    .deal .image img {
+        width: 95%;
     }
 }
 @media (max-width: 767px) {
     .deal {
         flex-direction: column;
-        margin-bottom: 60px;
+        text-align: center;
+        gap: 40px;
     }
     .deal .text h2 {
-        font-size: 27px;
-        text-align: center;
-        margin-bottom: 60px;
+        font-size: 26px;
+        padding: 0 15px;
+    }
+    .deal .image {
+        padding: 8px;
     }
     .deal .image img {
-        width: 370px;
-        height: 450px;
+        width: 90%;
     }
 }
 /* End Media */
