@@ -219,7 +219,7 @@ header .container nav ul li a:hover {
 }
 .departments .container {
     display: grid;
-    grid-template-columns: repeat(auto-fill, minmax(380px, 1fr));
+    grid-template-columns: repeat(auto-fill, minmax(300px, 1fr));
     gap: 30px;
 }
 .departments .depart {
@@ -243,6 +243,13 @@ header .container nav ul li a:hover {
     color: var(--p-color);
     line-height: 1.6;
 }
+/* Start Media */
+@media (max-width: 767px) {
+    .departments h2 {
+        font-size: 26px;
+    }
+}
+/* End Media */
 /* End Work Department */
 /* Start Form */
 /* Start Hiring Departments */
@@ -386,7 +393,7 @@ header .container nav ul li a:hover {
         margin-bottom: 30px;
     }
     .form-section .form form .input input {
-        font-size: 16px;
+        font-size: 14px;
     }
     .form-section .hiring .hiring-requirements .req h3 {
         font-size: 18px;
